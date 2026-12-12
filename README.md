@@ -72,7 +72,7 @@ Smithery is a platform for discovering, deploying, and managing Model Context Pr
 
 Everything profiled for Smithery is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/smithery/](https://apis.io/providers/smithery/)** — or go straight to one of the APIs or properties below.
 
-### APIs (9)
+### APIs (10)
 
 - [Smithery Connect API](https://apis.io/apis/smithery/smithery-connect-api/) — The connect API from Smithery — 12 operation(s) for connect.
 - [Smithery connect.mcp API](https://apis.io/apis/smithery/smithery-connect-mcp-api/) — The connect.mcp API from Smithery — 1 operation(s) for connect.mcp.
@@ -83,6 +83,7 @@ Everything profiled for Smithery is published on APIs.io rather than in this rep
 - [Smithery Servers API](https://apis.io/apis/smithery/smithery-servers-api/) — Browse the MCP server registry, manage server configuration, and handle deployments
 - [Smithery Skills API](https://apis.io/apis/smithery/smithery-skills-api/) — Discover and search reusable prompt-based skills for MCP servers
 - [Smithery Tokens API](https://apis.io/apis/smithery/smithery-tokens-api/) — The tokens API from Smithery — 1 operation(s) for tokens.
+- [Smithery API](https://apis.io/apis/smithery/smithery-api/) — API for the Smithery platform (MCP server registry, deployments, tools, and token management)
 
 ### Published properties
 
